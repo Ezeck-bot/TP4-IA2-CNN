@@ -12,7 +12,7 @@ from samva.model import get_model
 TEST_SIZE = 0.2
 EPOQUES = 10
 
-def main():
+def main() -> None:
 
     dataset_path = Path("src/samva/data/gtsrb")
 
